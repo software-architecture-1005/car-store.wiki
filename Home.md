@@ -5,5 +5,5 @@
 * Juan Carlos Muñoz Trejos.
 #### Tabla de Contenido:
 * [Entregable](Entregable)
-* [Guía de estilo de programación](Guía#de#estilo#de#programación)
-* [Reglas de programación](Reglas#de#programación)
+* [Guía de estilo de programación](Guía_de_estilo_de_programación)
+* [Reglas de programación](Reglas_de_programación)
