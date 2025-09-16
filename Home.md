@@ -7,3 +7,4 @@
 * [Entregable](Entregable)
 * [Guía de estilo de programación](Guía%20de%20estilo%20de%20programación)
 * [Reglas de programación](Reglas%20de%20programación)
+* [Funcionalidades interesantes](Funcionalidades%20interesantes)
